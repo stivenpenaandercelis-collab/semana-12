@@ -1,0 +1,3 @@
+Evento: Nueva firma registrada en una causa.
+Mensaje: "¡Nuevo apoyo registrado para la causa!"
+Información que no debe enviarse: Cédulas, números de teléfono, correos electrónicos o cualquier otro dato personal sensible.

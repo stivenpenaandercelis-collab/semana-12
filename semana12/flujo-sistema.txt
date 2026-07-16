@@ -1,0 +1,5 @@
+1. Un ciudadano ingresa a la plataforma y crea una causa comunitaria.
+2. La causa se registra en la base de datos con un contador de apoyos en cero.
+3. Otros ciudadanos entran al sitio y registran su apoyo a la causa.
+4. El sistema actualiza y cuenta los apoyos recibidos en tiempo real.
+5. El sistema genera un documento PDF formal con la petición y el total de firmas.

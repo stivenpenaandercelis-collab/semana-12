@@ -1,0 +1,15 @@
+Causa
+id
+titulo
+descripcion
+fecha
+
+Apoyo
+id
+causa_id
+nombre
+fecha
+
+Explicación:
+La entidad Causa sirve para guardar la información de las propuestas creadas por los usuarios.
+La entidad Apoyo sirve para registrar cada firma de respaldo, asociándola a su respectiva causa a través del campo causa_id.
